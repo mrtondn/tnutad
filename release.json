@@ -1,0 +1,32 @@
+{
+  "releases": [
+    {
+      "version": "0.2.138",
+      "edition": "tnut",
+      "published": "2026-12-21T13:00:09Z",
+      "notes": "Cập nhật bảo mật",
+      "installer": true,
+      "server": {
+        "name": "qlpm-server.exe",
+        "url": "https://github.com/mrtondn/tnutad/releases/download/v0.2.138/qlpm-server-tnut.exe",
+        "size": 32474440,
+        "sha256": "2de392512a139371234013914fd83857651dbc7bb0660e1790e62f18d5b16432"
+      }
+    },
+    {
+      "version": "0.2.138",
+      "edition": "thpt",
+      "published": "2026-12-21T13:01:29Z",
+      "notes": "Cập nhật bảo mật",
+      "installer": true,
+      "server": {
+        "name": "qlpm-server.exe",
+        "url": "https://github.com/mrtondn/tnutad/releases/download/v0.2.138/qlpm-server-thpt.exe",
+        "size": 32475464,
+        "sha256": "4d493266b2c4a7273e4ba0abeb534942b48bea96d07fcd59b3990903e04da52f"
+      }
+    }
+  ],
+  "updated": "2026-12-21T13:01:29Z",
+  "sig": "xkIcTxpmAbbMkACgQn1o3ieeE4/FOihJYs+nF35Iy0MNHGpVzjYqS01pkGESOFXwdK0ttn1cp859wATbW/G2AA=="
+}
