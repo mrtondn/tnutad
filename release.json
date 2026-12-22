@@ -1,6 +1,28 @@
 {
   "releases": [
     {
+      "version": "0.2.154",
+      "edition": "tnut",
+      "published": "2026-12-22T04:38:30Z",
+      "server": {
+        "name": "qlpm-server.exe",
+        "url": "https://github.com/mrtondn/tnutad/releases/download/v0.2.154/qlpm-server-tnut.exe",
+        "size": 32716616,
+        "sha256": "04b63eae3808779a0927ccbcd455351c3b1e04923fbbdbad7a734af6a0210d35"
+      }
+    },
+    {
+      "version": "0.2.154",
+      "edition": "thpt",
+      "published": "2026-12-22T04:38:36Z",
+      "server": {
+        "name": "qlpm-server.exe",
+        "url": "https://github.com/mrtondn/tnutad/releases/download/v0.2.154/qlpm-server-thpt.exe",
+        "size": 32716616,
+        "sha256": "3f9d4110959064675277cab9290724b7eaa83fa176dc925f26c700e7af21803c"
+      }
+    },
+    {
       "version": "0.2.153",
       "edition": "tnut",
       "published": "2026-12-22T04:14:12Z",
@@ -89,32 +111,8 @@
         "size": 32601928,
         "sha256": "c90ba59b5ed82757a49d95c81fd0b97ec5e80a8958651e64438cbf781a47d255"
       }
-    },
-    {
-      "version": "0.2.142",
-      "edition": "tnut",
-      "published": "2026-12-21T14:19:12Z",
-      "notes": "Cập nhật, vá lỗi trình chiếu",
-      "server": {
-        "name": "qlpm-server.exe",
-        "url": "https://github.com/mrtondn/tnutad/releases/download/v0.2.142/qlpm-server-tnut.exe",
-        "size": 32590664,
-        "sha256": "0dc2b43bfe529bf6146489dd489c504f12e6304336a725c78462098cc1d3e2df"
-      }
-    },
-    {
-      "version": "0.2.142",
-      "edition": "thpt",
-      "published": "2026-12-21T14:20:10Z",
-      "notes": "Cập nhật, vá lỗi trình chiếu",
-      "server": {
-        "name": "qlpm-server.exe",
-        "url": "https://github.com/mrtondn/tnutad/releases/download/v0.2.142/qlpm-server-thpt.exe",
-        "size": 32591176,
-        "sha256": "fa730f3aa5be8ba5f019980305698d97c90a8295f2ac315847c4555ca594cfa4"
-      }
     }
   ],
-  "updated": "2026-12-22T04:14:18Z",
-  "sig": "9MXqL4BIR0eSK0uuY10FxoW4R/uFwn38lepwtEsDzsy4+Nz8VrFJmjeckWdEYFCOAwC4owXOTueowNRZ408JDg=="
+  "updated": "2026-12-22T04:38:36Z",
+  "sig": "8NuVXuUjwoNSOvDrFG/N25jP+lIZlcbOAx+mzqgs2elCZC/Gra2OAU4Ad5e6o03evxhUL9cH5djr20CabVEtCA=="
 }
