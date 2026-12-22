@@ -1,6 +1,16 @@
 {
   "text": "Trường Đại học Kỹ thuật Công nghiệp (*Mã xét tuyển:* **DTK**)",
   "url": "https://admission.tnut.edu.vn",
-  "updated": "2026-12-21T09:19:50Z",
-  "sig": "g8elFEvGSb1klBtcU8A9O+NYoXwGIoosrXeOelBsz+pgON5CW1v/2B8SV+W8oJDXErZsF3bpDry4fxQu7ZIYCQ=="
+  "updated": "2026-12-22T04:39:44Z",
+  "sig": "JIlCHq9Pm5O0zcMvgNeYBU7t7mV+KRzXbeIoCKtzIIOqaOO8fQ6wypKUq6KKZkhc6VwMM1YuTq+r/S6GGTx4AA==",
+  "uni": {
+    "lines": [
+      {
+        "text": "Phòng QLNH\u0026TTTV",
+        "url": "https://facebook.com/mrtondn"
+      }
+    ],
+    "every_min": 5
+  },
+  "sig_uni": "kMCsnI65HOHnxIcd6L9CC+nN8IsRdwROYYPAPw9WzNeFqg69nYAN1jVved/5/ibSJJ3bV26MBVnOYc5zCE0XBw=="
 }
