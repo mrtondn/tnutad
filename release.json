@@ -1,6 +1,28 @@
 {
   "releases": [
     {
+      "version": "0.2.153",
+      "edition": "tnut",
+      "published": "2026-12-22T04:14:12Z",
+      "server": {
+        "name": "qlpm-server.exe",
+        "url": "https://github.com/mrtondn/tnutad/releases/download/v0.2.153/qlpm-server-tnut.exe",
+        "size": 32701768,
+        "sha256": "4e5e9afae337850837e873f1be2fa2e8a3a25306541203f8638971452994ec03"
+      }
+    },
+    {
+      "version": "0.2.153",
+      "edition": "thpt",
+      "published": "2026-12-22T04:14:18Z",
+      "server": {
+        "name": "qlpm-server.exe",
+        "url": "https://github.com/mrtondn/tnutad/releases/download/v0.2.153/qlpm-server-thpt.exe",
+        "size": 32702280,
+        "sha256": "b34d9c104f271c7d7f7385695aa254799d999dedb23ee936a6bc1273bf38e58a"
+      }
+    },
+    {
       "version": "0.2.151",
       "edition": "tnut",
       "published": "2026-12-22T03:35:48Z",
@@ -91,34 +113,8 @@
         "size": 32591176,
         "sha256": "fa730f3aa5be8ba5f019980305698d97c90a8295f2ac315847c4555ca594cfa4"
       }
-    },
-    {
-      "version": "0.2.141",
-      "edition": "tnut",
-      "published": "2026-12-21T14:08:23Z",
-      "notes": "Cập nhật, tối ưu chức năng trình chiếu",
-      "installer": true,
-      "server": {
-        "name": "qlpm-server.exe",
-        "url": "https://github.com/mrtondn/tnutad/releases/download/v0.2.141/qlpm-server-tnut.exe",
-        "size": 32587592,
-        "sha256": "46f36733572d11d34bf9c27ab16eadc64561a28c230fe510819ea3290ac015cd"
-      }
-    },
-    {
-      "version": "0.2.141",
-      "edition": "thpt",
-      "published": "2026-12-21T14:09:16Z",
-      "notes": "Cập nhật, tối ưu chức năng trình chiếu",
-      "installer": true,
-      "server": {
-        "name": "qlpm-server.exe",
-        "url": "https://github.com/mrtondn/tnutad/releases/download/v0.2.141/qlpm-server-thpt.exe",
-        "size": 32588616,
-        "sha256": "871f7892c771c6eac29572c5095a06fc4124dd0f8ddf3ef9870420e72be3d804"
-      }
     }
   ],
-  "updated": "2026-12-22T03:35:54Z",
-  "sig": "faGkhH29ZRy0fBzmIB7rP8qhhbPvI0WasE8vwBzV5ibiPAE6C+bxGbZQbhG4e3naI0S6RuEbc12reQhebZA4AQ=="
+  "updated": "2026-12-22T04:14:18Z",
+  "sig": "9MXqL4BIR0eSK0uuY10FxoW4R/uFwn38lepwtEsDzsy4+Nz8VrFJmjeckWdEYFCOAwC4owXOTueowNRZ408JDg=="
 }
